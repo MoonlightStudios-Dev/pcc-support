@@ -1,0 +1,115 @@
+<!doctype html><html lang="nl" id="top"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#11583d">
+<title>Hulp bij Kookkast · Moonlight Studios</title><link rel="icon" href="pcc.png">
+<link rel="alternate" hreflang="en" href="en.html">
+<style>:root {
+  color-scheme:light;
+  --paper:#fcfaf5;
+  --ink:#172e24;
+  --leaf:#11583d;
+  --soft:#e6efdf;
+  --line:#d5ddcf;
+  --muted:#4b6254;
+  --red:#ac3925;
+  --gold:#ffe2a0;
+  background:var(--paper);
+  color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  scroll-padding-top:1.75rem;
+  -webkit-text-size-adjust:100%;
+}
+* { box-sizing:border-box }
+body,h1,h2,p,ol { margin:0 }
+body { overflow-wrap:anywhere }
+body>header,main,footer { width:min(92%,65rem); margin-inline:auto }
+header,nav,.brand,footer,.contact { display:flex; align-items:center; flex-wrap:wrap }
+header,footer,.contact { justify-content:space-between; gap:1rem }
+header { padding:1.3rem .1rem }
+.brand { flex-wrap:nowrap; gap:.7rem; font-size:1.1rem; font-weight:750; line-height:1.15; text-decoration:none; letter-spacing:-.03em }
+.brand img { width:3.1rem; height:3.1rem; display:block; border-radius:23% }
+.brand small { display:block; margin-top:.32rem; font-size:.74rem; font-weight:500; letter-spacing:.015em; color:var(--muted) }
+nav { gap:clamp(.65rem,3vw,1.7rem); font-size:.92rem }
+a { color:var(--leaf); font-weight:650; text-underline-offset:.2em }
+a:hover { color:var(--red) }
+:focus-visible { outline:.19rem solid #cc621d; outline-offset:.28rem; border-radius:.18rem }
+nav a { display:inline-block; padding:.45rem 0; text-decoration:none }
+nav a:last-child { padding-left:1rem; border-left:1px solid var(--line) }
+[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.38rem }
+.skip { position:absolute; left:-9999px }
+.skip:focus { top:.6rem; left:.6rem; color:white; background:var(--leaf); z-index:1; padding:.6rem }
+.hero { background:var(--leaf); color:var(--paper); padding:clamp(1.6rem,5.5vw,4rem); border-radius:1.35rem }
+.hero .eyebrow { color:var(--gold); font-size:.78rem; font-weight:680; letter-spacing:.09em; text-transform:uppercase }
+h1,h2 { text-wrap:balance; font-family:Georgia,"Times New Roman",serif; font-weight:500; letter-spacing:-.04em; line-height:1.1 }
+h1 { margin:.6rem 0 1rem; font-size:clamp(2.2rem,6.2vw,4.35rem); max-width:19ch }
+h2 { color:var(--leaf); font-size:clamp(1.65rem,3.8vw,2.25rem); margin-bottom:.85rem }
+.lead { max-width:53ch; font-size:clamp(1rem,2vw,1.16rem); color:#f7f6ed }
+.hero a { display:inline-flex; align-items:center; gap:1rem; margin-top:1.4rem; color:var(--ink); background:var(--gold); border-radius:2rem; padding:.62rem 1.15rem; text-decoration:none; line-height:1.35 }
+.hero a:hover { background:white }
+.hero a::after { content:'↓' }
+.sections { max-width:44rem; margin:clamp(2rem,5vw,3.4rem) auto }
+.sections>section+section { margin-top:2.2rem; border-top:1px solid var(--line); padding-top:2rem }
+p+p,.scope { margin-top:.8rem }
+.scope { color:var(--muted); font-size:.93rem }
+ol { list-style:none; padding:0; counter-reset:steps }
+li { counter-increment:steps; position:relative; padding:.58rem 0 .58rem 3.2rem; min-height:3rem }
+li::before { content:counter(steps); display:grid; place-items:center; position:absolute; left:0; top:.45rem; height:2.15rem; width:2.15rem; border-radius:50%; font:700 1rem/1 "Segoe UI",sans-serif; background:var(--soft); color:var(--leaf) }
+details { border-bottom:1px solid var(--line) }
+summary { position:relative; font-weight:680; list-style:none; cursor:pointer; padding:1rem 2.6rem 1rem 0; color:var(--ink) }
+summary::-webkit-details-marker { display:none }
+summary::after { content:'+'; color:var(--red); position:absolute; right:.35rem; top:1rem; font-size:1.48rem; font-weight:400; line-height:1 }
+details[open] summary::after { content:'−' }
+details[open] summary,summary:hover { color:var(--leaf) }
+details p { padding-right:1rem }
+details p:last-child { padding-bottom:1.35rem }
+.contact { align-items:flex-start; border-radius:1.2rem; padding:clamp(1.45rem,4vw,2.5rem); background:var(--soft) }
+.contact>div { flex:1 1 17rem; min-width:0 }
+.contact h2 { margin-top:0 }
+.contact address { flex:0 1 24rem; max-width:100%; font-style:normal; line-height:1.55 }
+.contact address span { display:block; font-size:.93rem; margin-bottom:.7rem }
+.contact address a { display:inline-block; max-width:100% }
+footer { color:var(--muted); font-size:.87rem; padding:1.6rem .25rem 2rem }
+@media(max-width:44rem) {
+ body>header,main,footer { width:min(91%,40rem) }
+ header { flex-direction:column; align-items:flex-start; gap:.55rem; padding:1rem 0 .7rem }
+ nav { width:100%; justify-content:space-between; font-size:.88rem; column-gap:.5rem }
+ nav a:last-child { padding-left:.55rem }
+ .sections { padding-inline:.25rem }
+ .hero { border-radius:1rem }
+ .contact { flex-direction:column }
+ .contact>div,.contact address { flex:auto }
+}
+@media(max-width:23rem) { :root{font-size:16px} h1{font-size:2rem} nav{font-size:.82rem} }
+@media print {
+ :root { background:white; font-size:10pt }
+ header nav,.hero a,.skip,footer a { display:none }
+ .hero,.contact { color:black; background:none; padding:0 }
+ .hero .eyebrow,.lead { color:black }
+ h1 { font-size:26pt; max-width:none }
+ h2 { font-size:16pt; break-after:avoid }
+ .sections { max-width:none; margin:1rem 0 }
+ .sections>section+section { padding-top:1rem; margin-top:1rem }
+ details,li,.contact { break-inside:avoid }
+ details::details-content { display:block; content-visibility:visible }
+ summary::after { display:none }
+}</style></head><body>
+<a class="skip" href="#content">Naar de inhoud</a>
+<header><a class="brand" href="index.html"><img src="pcc.png" alt="" width="56" height="56"><span>Kookkast<small>Moonlight Studios</small></span></a>
+<nav><a href="index.html" aria-current="page">Hulp</a><a href="privacy.html">Privacyverklaring</a><a href="en.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="content"><div class="hero"><p class="eyebrow">iPhone · Android &nbsp; / &nbsp; 0.9.3</p><h1>Hulp bij Kookkast</h1>
+<p class="lead">Plan een maaltijd met wat je al hebt. Kookkast rekent uit wat er nog op je boodschappenlijstje moet.</p><a href="#contact">Mail ons</a></div>
+<div class="sections"><section><h2>Je eerste boodschappenlijstje</h2><ol><li>Tik in <b>Voorraad</b> op het plusje. Vul een product, de hoeveelheid en de bewaarplek in. Gebruik daarna <b>Product toevoegen</b> voor het volgende product.</li><li>Tik op <b>Recepten maken</b>. Zoek op een ingrediënt, open een gerecht en kies het aantal eters.</li><li>Tik op <b>Zet recept op lijstje</b>. Bij <b>Lijstje</b> zie je welke ingrediënten je nog nodig hebt.</li></ol></section>
+<section><h2>Veelgestelde vragen</h2><details open><summary>Waarom staat er ‘Niet in huis’ als ik het product wel heb?</summary><p>Een ander gerecht kan al een deel van je voorraad gebruiken. Stel dat je 300 g kip hebt. Reserveer je voor het eerste recept 250 g, dan staat er <b>In winkelmandje</b>. Er blijft 50 g over voor een tweede recept.</p>
+<p>Vraagt dat tweede recept ook om 250 g kip? Dan staat er <b>Niet in huis</b> en ontbreekt nog 200 g. Tik op de kip en zet het tekort op je lijstje. De status wordt <b>In boodschappenlijstje</b>. De app telt ook mee wat je zelf al op je lijstje hebt gezet.</p></details>
+<details><summary>Hoe maak ik een weekmenu?</summary><p>Open <b>Vandaag</b> en kies <b>Weekmenu</b>. Kies zelf per dag een gerecht of laat de app lege dagen invullen. Controleer het aantal eters en de kooktijd. Kijk daarna bij <b>Lijstje</b> wat je nog mist.</p></details>
+<details><summary>Hoe lees ik de prijs op mijn lijstje?</summary><p>Kies voor elk product de juiste winkel en verpakking. Voor de boodschappen telt de hele verpakking mee. Voor de portie telt alleen het deel dat je gebruikt. Ontbreekt een prijs, dan toont de app een deelbedrag. De prijzen komen uit Nederlandse winkels en zijn indicaties van 27 december 2026.</p></details>
+<details><summary>Wat als de scan van een bon of etiket niet klopt?</summary><p>Probeer een scherpe foto zonder schittering of voer de tekst zelf in. Controleer de winkel, datum, regels, hoeveelheden en het totaal. Vink de producten voor je voorraad aan. Kies je ervoor de bon in je budget op te nemen, dan telt de hele bon mee.</p></details>
+<details><summary>Hoe deel ik mijn voorraad?</summary><p>Kies in <b>Voorraad</b> voor <b>Samen delen</b> en open de optie voor een bestand. Bewaar een kopie en open deze op het andere toestel. Controleer wat je samenvoegt. Na wijzigingen wissel je opnieuw een bestand uit.</p>
+<p>Op twee iPhones kun je dezelfde gedeelde map in iCloud Drive kiezen. Gebruik een aparte map. Zorg dat beide personen bestanden kunnen wijzigen. Een volledige back-up bevat ook privégegevens. Deel daarom alleen het voorraadbestand.</p></details>
+<details><summary>Hoe zet ik mijn gegevens over?</summary><p>Open <b>Jouw keuken</b> en kies <b>Back-up en herstel</b>. Maak een back-up en bewaar het JSON-bestand privé. Maak ook een kopie op het nieuwe toestel als daar gegevens staan. Stop een eventuele mapkoppeling voordat je herstelt. Kies op het nieuwe toestel <b>Back-up herstellen</b> en controleer de aantallen. Bevestigen vervangt de lokale keuken.</p></details>
+<details><summary>Waar moet ik op letten bij recepten en dieetfilters?</summary><p>Een <b>Proefrecept</b> is een Nederlandstalige conceptvariant. Deze varianten zijn nog niet afzonderlijk proefgekookt. Controleer bij andere porties ook de aantallen in de stappen en de bereidingstijd. De afbeeldingen zijn voorbeelden en de voedingswaarden zijn schattingen. Controleer bij allergieën altijd de etiketten.</p></details>
+<details><summary>Waarom zie ik een advertentievoorbeeld?</summary><p>In deze versie kun je bij een recept zelf een voorbeeld openen dat bij de app hoort. Er is geen externe advertentiedienst actief. Je kunt in deze versie niets kopen.</p></details>
+<details><summary>Hoe verwijder ik mijn gegevens?</summary><p>De <a href="privacy.html#delete">privacyverklaring</a> beschrijft hoe je een uitgave, een lijst of je volledige lokale keuken verwijdert en wat je met gedeelde kopieën doet.</p></details></section></div>
+<section id="contact" class="contact"><div><h2>Hulp nodig?</h2><p>Noem je telefoonmodel, de appversie en wat er gebeurde. Stuur geen foto’s, bonnen, back-ups of medische gegevens mee.</p></div>
+<address><b>Moonlight Studios</b><span>Verwerkingsverantwoordelijke · Jeffrey Winkelman</span><a href="mailto:moonlightstudios.developer@gmail.com">moonlightstudios.developer@gmail.com</a></address></section></main>
+<footer><span>Bijgewerkt op 28 december 2026</span><a href="#top">Terug naar boven</a></footer></body></html>

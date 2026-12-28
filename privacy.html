@@ -1,0 +1,121 @@
+<!doctype html><html lang="nl" id="top"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="theme-color" content="#11583d">
+<title>Privacyverklaring · Kookkast · Moonlight Studios</title><link rel="icon" href="pcc.png">
+<link rel="alternate" hreflang="en" href="privacy-en.html">
+<style>:root {
+  color-scheme:light;
+  --paper:#fcfaf5;
+  --ink:#172e24;
+  --leaf:#11583d;
+  --soft:#e6efdf;
+  --line:#d5ddcf;
+  --muted:#4b6254;
+  --red:#ac3925;
+  --gold:#ffe2a0;
+  background:var(--paper);
+  color:var(--ink);
+  font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  scroll-padding-top:1.75rem;
+  -webkit-text-size-adjust:100%;
+}
+* { box-sizing:border-box }
+body,h1,h2,p,ol { margin:0 }
+body { overflow-wrap:anywhere }
+body>header,main,footer { width:min(92%,65rem); margin-inline:auto }
+header,nav,.brand,footer,.contact { display:flex; align-items:center; flex-wrap:wrap }
+header,footer,.contact { justify-content:space-between; gap:1rem }
+header { padding:1.3rem .1rem }
+.brand { flex-wrap:nowrap; gap:.7rem; font-size:1.1rem; font-weight:750; line-height:1.15; text-decoration:none; letter-spacing:-.03em }
+.brand img { width:3.1rem; height:3.1rem; display:block; border-radius:23% }
+.brand small { display:block; margin-top:.32rem; font-size:.74rem; font-weight:500; letter-spacing:.015em; color:var(--muted) }
+nav { gap:clamp(.65rem,3vw,1.7rem); font-size:.92rem }
+a { color:var(--leaf); font-weight:650; text-underline-offset:.2em }
+a:hover { color:var(--red) }
+:focus-visible { outline:.19rem solid #cc621d; outline-offset:.28rem; border-radius:.18rem }
+nav a { display:inline-block; padding:.45rem 0; text-decoration:none }
+nav a:last-child { padding-left:1rem; border-left:1px solid var(--line) }
+[aria-current] { text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:.38rem }
+.skip { position:absolute; left:-9999px }
+.skip:focus { top:.6rem; left:.6rem; color:white; background:var(--leaf); z-index:1; padding:.6rem }
+.hero { background:var(--leaf); color:var(--paper); padding:clamp(1.6rem,5.5vw,4rem); border-radius:1.35rem }
+.hero .eyebrow { color:var(--gold); font-size:.78rem; font-weight:680; letter-spacing:.09em; text-transform:uppercase }
+h1,h2 { text-wrap:balance; font-family:Georgia,"Times New Roman",serif; font-weight:500; letter-spacing:-.04em; line-height:1.1 }
+h1 { margin:.6rem 0 1rem; font-size:clamp(2.2rem,6.2vw,4.35rem); max-width:19ch }
+h2 { color:var(--leaf); font-size:clamp(1.65rem,3.8vw,2.25rem); margin-bottom:.85rem }
+.lead { max-width:53ch; font-size:clamp(1rem,2vw,1.16rem); color:#f7f6ed }
+.hero a { display:inline-flex; align-items:center; gap:1rem; margin-top:1.4rem; color:var(--ink); background:var(--gold); border-radius:2rem; padding:.62rem 1.15rem; text-decoration:none; line-height:1.35 }
+.hero a:hover { background:white }
+.hero a::after { content:'↓' }
+.sections { max-width:44rem; margin:clamp(2rem,5vw,3.4rem) auto }
+.sections>section+section { margin-top:2.2rem; border-top:1px solid var(--line); padding-top:2rem }
+p+p,.scope { margin-top:.8rem }
+.scope { color:var(--muted); font-size:.93rem }
+ol { list-style:none; padding:0; counter-reset:steps }
+li { counter-increment:steps; position:relative; padding:.58rem 0 .58rem 3.2rem; min-height:3rem }
+li::before { content:counter(steps); display:grid; place-items:center; position:absolute; left:0; top:.45rem; height:2.15rem; width:2.15rem; border-radius:50%; font:700 1rem/1 "Segoe UI",sans-serif; background:var(--soft); color:var(--leaf) }
+details { border-bottom:1px solid var(--line) }
+summary { position:relative; font-weight:680; list-style:none; cursor:pointer; padding:1rem 2.6rem 1rem 0; color:var(--ink) }
+summary::-webkit-details-marker { display:none }
+summary::after { content:'+'; color:var(--red); position:absolute; right:.35rem; top:1rem; font-size:1.48rem; font-weight:400; line-height:1 }
+details[open] summary::after { content:'−' }
+details[open] summary,summary:hover { color:var(--leaf) }
+details p { padding-right:1rem }
+details p:last-child { padding-bottom:1.35rem }
+.contact { align-items:flex-start; border-radius:1.2rem; padding:clamp(1.45rem,4vw,2.5rem); background:var(--soft) }
+.contact>div { flex:1 1 17rem; min-width:0 }
+.contact h2 { margin-top:0 }
+.contact address { flex:0 1 24rem; max-width:100%; font-style:normal; line-height:1.55 }
+.contact address span { display:block; font-size:.93rem; margin-bottom:.7rem }
+.contact address a { display:inline-block; max-width:100% }
+footer { color:var(--muted); font-size:.87rem; padding:1.6rem .25rem 2rem }
+@media(max-width:44rem) {
+ body>header,main,footer { width:min(91%,40rem) }
+ header { flex-direction:column; align-items:flex-start; gap:.55rem; padding:1rem 0 .7rem }
+ nav { width:100%; justify-content:space-between; font-size:.88rem; column-gap:.5rem }
+ nav a:last-child { padding-left:.55rem }
+ .sections { padding-inline:.25rem }
+ .hero { border-radius:1rem }
+ .contact { flex-direction:column }
+ .contact>div,.contact address { flex:auto }
+}
+@media(max-width:23rem) { :root{font-size:16px} h1{font-size:2rem} nav{font-size:.82rem} }
+@media print {
+ :root { background:white; font-size:10pt }
+ header nav,.hero a,.skip,footer a { display:none }
+ .hero,.contact { color:black; background:none; padding:0 }
+ .hero .eyebrow,.lead { color:black }
+ h1 { font-size:26pt; max-width:none }
+ h2 { font-size:16pt; break-after:avoid }
+ .sections { max-width:none; margin:1rem 0 }
+ .sections>section+section { padding-top:1rem; margin-top:1rem }
+ details,li,.contact { break-inside:avoid }
+ details::details-content { display:block; content-visibility:visible }
+ summary::after { display:none }
+}</style></head><body>
+<a class="skip" href="#content">Naar de inhoud</a>
+<header><a class="brand" href="index.html"><img src="pcc.png" alt="" width="56" height="56"><span>Kookkast<small>Moonlight Studios</small></span></a>
+<nav><a href="index.html">Hulp</a><a href="privacy.html" aria-current="page">Privacyverklaring</a><a href="privacy-en.html" lang="en" hreflang="en">English</a></nav></header>
+<main id="content"><div class="hero"><p class="eyebrow">iPhone · Android &nbsp; / &nbsp; 0.9.3</p><h1>Privacyverklaring</h1>
+<p class="lead">Je gebruikt Kookkast zonder account. Je keuken staat op je apparaat. Je kiest zelf of je gegevens deelt.</p><a href="#contact">Verantwoordelijke en contact</a></div>
+<div class="sections"><p class="scope">Deze uitleg geldt voor de iPhone- en Android-app en deze hulpwebsite. De internationale naam van Kookkast is Pocket Cook Compass. De afzonderlijke privétest in de browser valt hierbuiten.</p><section id="device"><h2>Wat bewaart de app op je telefoon?</h2><p>De app gebruikt je voorraad, hoeveelheden, datums, favorieten, boodschappen, weekmenu en instellingen om te plannen en recepten te tonen. Eventuele dieetkeuzes en allergiefilters worden lokaal gebruikt. Je kunt ze leeg laten of wijzigen. De app leest geen gegevens uit Apple Gezondheid of Health Connect.</p>
+<p>Als je een bon in je budget opneemt, bewaart de app winkel, datum, totaal en bonregels. Ook regels die je niet voor de voorraad hebt aangevinkt, kunnen daarbij staan. Om dubbele invoer te herkennen, bewaart de app codes van de laatste 60 verwerkte bonnen. Ook een opgeslagen uitgave kan zo’n code bevatten.</p>
+<p>De app stuurt je keuken niet naar een server van Moonlight Studios. Wij kunnen je lokale keuken niet op afstand openen of herstellen.</p></section>
+<section id="camera"><h2>Foto’s, agenda en herinneringen</h2><p>Bij het scannen kies of maak je een foto. Apple Vision op iPhone of Tesseract op Android leest de tekst op je toestel. De app gebruikt de foto tijdelijk. De opgeslagen bon en voorraad bevatten geen foto. Het origineel kan in je fotobibliotheek blijven staan. Je kunt ook zelf tekst invoeren.</p>
+<p>Op de iPhone kun je lokale herinneringen voor houdbaarheidsdatums instellen. Toestemmingen voor meldingen en camera wijzig je in de toestelinstellingen. Op Android kun je een agendabestand met productnaam, datum, productcode en herinneringen opslaan. Je agenda kan geïmporteerde afspraken synchroniseren. Wis bestanden en afspraken apart.</p></section>
+<section id="sharing"><h2>Wat deel je met anderen?</h2><p>Als je een recept of boodschappenlijstje deelt, kies je een ontvanger of app. Die kan een kopie bewaren. In een voorraadbestand staan productgegevens, hoeveelheden, bewaarplekken, datums en codes om wijzigingen samen te voegen. Ook verwijzingen naar verwijderde producten kunnen erin staan. Het bestand bevat geen bonnen, budget, prijskeuzes, weekmenu of dieetfilters.</p>
+<p>Kies je op de iPhone een gedeelde map in iCloud Drive, dan bewaart de app een verwijzing naar de map en een willekeurige identificatie voor de voorraadbestanden. Iedereen met toegang tot de map kan de bestanden lezen. Met <b>Stop met delen</b> verbreek je de koppeling op dit apparaat. Beheer ook de toegang en de bestanden in de map zelf.</p>
+<p>Een volledige back-up bevat ook instellingen, bongegevens en uitgaven. Het JSON-bestand is leesbaar en heeft geen eigen wachtwoord. Bewaar het privé. De app sluit op Android automatische back-up en toesteloverdracht van appgegevens uit. Op de iPhone kunnen appgegevens in een systeemback-up staan. Ook de opslagdienst die je kiest kan kopieën maken.</p></section>
+<section id="store"><h2>Winkel en advertentievoorbeeld</h2><p>De app kan via Apple StoreKit of Google Play Billing controleren of je al recht hebt op advertentievrij gebruik. Dit kan bij het openen, bij terugkeer of op jouw verzoek gebeuren. De winkel kan bij herstel om aanmelding vragen. De controle gebruikt onder meer de productcode, aankoopstatus en transactiegegevens. De app stuurt daarvoor geen voorraad, dieetkeuzes, weekmenu of bongegevens naar de winkel.</p>
+<p>Versie 0.9.3 verkoopt niets. Het optionele advertentievoorbeeld zit in de app. Er is geen externe advertentiedienst actief.</p></section>
+<section id="delete"><h2>Gegevens wijzigen of verwijderen</h2><p>Je lokale gegevens blijven bewaard tot je ze aanpast, wist of de app met de gegevens verwijdert. Via <b>Jouw keuken</b> kun je een kopie maken, filters wijzigen en lijsten per onderdeel legen. Wis een uitgave bij <b>Budget</b>. De code voor dubbele bonnen kan daarna nog bij de recente bonnen staan.</p>
+<p><b>Stop eerst met delen</b> als je alleen je eigen voorraad wilt wissen. Een gekoppelde voorraad leegmaken kan de voorraad van je huisgenoot ook wissen.</p>
+<p>Wis voor een volledige lokale reset de appgegevens in Android of verwijder de app met alle gegevens op de iPhone. Ruim eigen exports, gedeelde bestanden en systeemback-ups apart op.</p></section>
+<section id="support"><h2>Contact en bezoek aan deze website</h2><p>Mailen is vrijwillig. Als je ons mailt, ontvangen we je e-mailadres en de informatie die je meestuurt. Stuur geen bonnen, back-ups of medische gegevens mee. We gebruiken <a href="https://policies.google.com/privacy?hl=nl">Gmail</a> van Google om te antwoorden. Ons gerechtvaardigd belang is gebruikers helpen en fouten oplossen.</p>
+<p>Wij verwijderen de correspondentie uit onze mailbox uiterlijk 3 maanden na afhandeling van je vraag. Als een wettelijke bewaarplicht geldt, bewaren we alleen de noodzakelijke gegevens voor die termijn.</p>
+<p>Deze pagina’s staan op <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>. Om de website te laden en misbruik te voorkomen, kan de hostingdienst je IP-adres, browsertype, tijdstip en opgevraagde pagina verwerken. GitHub legt IP-adressen vast voor beveiliging. Ons gerechtvaardigd belang is de site veilig en bereikbaar houden. We plaatsen zelf geen advertentietags of bezoekerstellers. De aanbieder bepaalt de bewaartermijn van technische gegevens aan de hand van beveiliging, dienstverlening en wettelijke verplichtingen.</p>
+<p>De aanbieders kunnen gegevens verwerken buiten de Europese Economische Ruimte, onder meer in de Verenigde Staten. Waar nodig kunnen een adequaatheidsbesluit of Europese standaardcontractbepalingen van toepassing zijn. Lees het beleid van de hostingdienst en de informatie van <a href="https://policies.google.com/privacy/frameworks?hl=nl">Google over doorgifte</a>. Vraag ons gerust om meer informatie.</p></section>
+<section id="rights"><h2>Je privacyrechten</h2><p>Je kunt ons vragen welke persoonsgegevens wij verwerken en waar van toepassing om een kopie, correctie, verwijdering, beperking of overdracht vragen. Je kunt bezwaar maken en eventuele toestemming intrekken. Mail ons voor zo’n verzoek. Je kunt ook een klacht indienen bij de <a href="https://autoriteitpersoonsgegevens.nl/">Autoriteit Persoonsgegevens</a> of je lokale toezichthouder.</p></section></div>
+<section id="contact" class="contact"><div><h2>Verantwoordelijke en contact</h2><p>Gebruik dit adres voor hulp en vragen over je privacy.</p></div>
+<address><b>Moonlight Studios</b><span>Verwerkingsverantwoordelijke · Jeffrey Winkelman</span><a href="mailto:moonlightstudios.developer@gmail.com">moonlightstudios.developer@gmail.com</a></address></section></main>
+<footer><span>Bijgewerkt op 28 december 2026</span><a href="#top">Terug naar boven</a></footer></body></html>
